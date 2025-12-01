@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SBPU_Program", "SBPU_Program\SBPU_Program.vcxproj", "{44AE26BD-B7A2-47AF-8BBC-E766BACB293C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{44AE26BD-B7A2-47AF-8BBC-E766BACB293C}.Debug|x64.ActiveCfg = Debug|x64
+		{44AE26BD-B7A2-47AF-8BBC-E766BACB293C}.Debug|x64.Build.0 = Debug|x64
+		{44AE26BD-B7A2-47AF-8BBC-E766BACB293C}.Debug|x86.ActiveCfg = Debug|Win32
+		{44AE26BD-B7A2-47AF-8BBC-E766BACB293C}.Debug|x86.Build.0 = Debug|Win32
+		{44AE26BD-B7A2-47AF-8BBC-E766BACB293C}.Release|x64.ActiveCfg = Release|x64
+		{44AE26BD-B7A2-47AF-8BBC-E766BACB293C}.Release|x64.Build.0 = Release|x64
+		{44AE26BD-B7A2-47AF-8BBC-E766BACB293C}.Release|x86.ActiveCfg = Release|Win32
+		{44AE26BD-B7A2-47AF-8BBC-E766BACB293C}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D1EE0DA9-5681-4562-8D18-38FF6D4427E5}
+	EndGlobalSection
+EndGlobal
